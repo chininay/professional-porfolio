@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 
 function HomePage() {
-  const [selectedCert, setSelectedCert] = useState(null);
+  const [, setSelectedCert] = useState(null);
   const [showContact, setShowContact] = useState(false);
 
   return (
